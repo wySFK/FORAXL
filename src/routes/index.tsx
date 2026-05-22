@@ -8,7 +8,7 @@ import photo3 from "@/assets/photo3.jpg";
 import photo4 from "@/assets/photo4.jpg";
 import photo5 from "@/assets/photo5.jpg";
 import photo6 from "@/assets/photo6.jpg";
-import musicUrl from "../../eraserheads.mp3";
+import musicUrl from "../../eraserheads.mp3?url";
 
 export const Route = createFileRoute("/")({
   component: Index,
